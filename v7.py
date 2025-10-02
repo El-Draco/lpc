@@ -702,7 +702,7 @@ with st.sidebar:
 
     st.markdown("### Options")
     conservative = st.toggle("Conservative scoring (stricter)", value=True)
-    ocr_pptx     = st.toggle("OCR images in PPTX (if available)", value=False)
+    ocr_pptx     = st.toggle("OCR images in PPTX (if available)", value=True)
     ocr_pdf      = st.toggle("OCR pages in PDFs (if needed)", value=True)
     force_fresh  = st.toggle("Force fresh analysis (ignore cache)", value=False)
 
