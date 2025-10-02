@@ -1,0 +1,21 @@
+[project]
+name = "lpc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "openai>=1.109.1",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.2",
+    "pdf2image>=1.17.0",
+    "pydantic>=2.11.9",
+    "pypdf2>=3.0.1",
+    "pytesseract>=0.3.13",
+    "python-docx>=1.2.0",
+    "python-pptx>=1.0.2",
+    "rapidfuzz>=3.14.1",
+    "streamlit>=1.50.0",
+    "unrar>=0.4",
+]
